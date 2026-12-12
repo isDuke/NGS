@@ -1,0 +1,212 @@
+STAR version=2.7.11b
+STAR compilation time,server,dir=2026-08-21T05:16:37+00:00 <place not set in Debian package>
+##### Command Line:
+/usr/lib/rna-star/bin/STAR-avx2 --runThreadN 16 --runMode alignReads --genomeDir ./1_MappingSTAR/a_IndexedGenome/ --outSAMtype BAM SortedByCoordinate --readFilesIn ./0_Data/b_FastqFiles/F10_GTGAAA_merged_sorted_end1.fq.gz ./0_Data/b_FastqFiles/F10_GTGAAA_merged_sorted_end2.fq.gz --readFilesCommand zcat --alignIntronMin 10 --alignIntronMax 25000 --outFilterMismatchNmax 10 --outSAMstrandField intronMotif --outFileNamePrefix ./1_MappingSTAR/b_LogFiles/F10_GTGAAA_
+##### Initial USER parameters from Command Line:
+outFileNamePrefix                 ./1_MappingSTAR/b_LogFiles/F10_GTGAAA_
+###### All USER parameters from Command Line:
+runThreadN                    16     ~RE-DEFINED
+runMode                       alignReads        ~RE-DEFINED
+genomeDir                     ./1_MappingSTAR/a_IndexedGenome/     ~RE-DEFINED
+outSAMtype                    BAM   SortedByCoordinate        ~RE-DEFINED
+readFilesIn                   ./0_Data/b_FastqFiles/F10_GTGAAA_merged_sorted_end1.fq.gz   ./0_Data/b_FastqFiles/F10_GTGAAA_merged_sorted_end2.fq.gz        ~RE-DEFINED
+readFilesCommand              zcat        ~RE-DEFINED
+alignIntronMin                10     ~RE-DEFINED
+alignIntronMax                25000     ~RE-DEFINED
+outFilterMismatchNmax         10     ~RE-DEFINED
+outSAMstrandField             intronMotif     ~RE-DEFINED
+outFileNamePrefix             ./1_MappingSTAR/b_LogFiles/F10_GTGAAA_     ~RE-DEFINED
+##### Finished reading parameters from all sources
+
+##### Final user re-defined parameters-----------------:
+runMode                           alignReads   
+runThreadN                        16
+genomeDir                         ./1_MappingSTAR/a_IndexedGenome/
+readFilesIn                       ./0_Data/b_FastqFiles/F10_GTGAAA_merged_sorted_end1.fq.gz   ./0_Data/b_FastqFiles/F10_GTGAAA_merged_sorted_end2.fq.gz   
+readFilesCommand                  zcat   
+outFileNamePrefix                 ./1_MappingSTAR/b_LogFiles/F10_GTGAAA_
+outSAMtype                        BAM   SortedByCoordinate   
+outSAMstrandField                 intronMotif
+outFilterMismatchNmax             10
+alignIntronMin                    10
+alignIntronMax                    25000
+
+-------------------------------
+##### Final effective command line:
+/usr/lib/rna-star/bin/STAR-avx2   --runMode alignReads      --runThreadN 16   --genomeDir ./1_MappingSTAR/a_IndexedGenome/   --readFilesIn ./0_Data/b_FastqFiles/F10_GTGAAA_merged_sorted_end1.fq.gz   ./0_Data/b_FastqFiles/F10_GTGAAA_merged_sorted_end2.fq.gz      --readFilesCommand zcat      --outFileNamePrefix ./1_MappingSTAR/b_LogFiles/F10_GTGAAA_   --outSAMtype BAM   SortedByCoordinate      --outSAMstrandField intronMotif   --outFilterMismatchNmax 10   --alignIntronMin 10   --alignIntronMax 25000
+----------------------------------------
+
+Number of fastq files for each mate = 1
+
+   Input read files for mate 1 :
+-rwxr-xr-x 1 ngs30 etudiant 1399197  9 déc.  14:27 ./0_Data/b_FastqFiles/F10_GTGAAA_merged_sorted_end1.fq.gz
+
+   readsCommandsFile:
+exec > "./1_MappingSTAR/b_LogFiles/F10_GTGAAA__STARtmp/tmp.fifo.read1"
+echo FILE 0
+zcat      "./0_Data/b_FastqFiles/F10_GTGAAA_merged_sorted_end1.fq.gz"
+
+
+   Input read files for mate 2 :
+-rwxr-xr-x 1 ngs30 etudiant 1430124  9 déc.  14:27 ./0_Data/b_FastqFiles/F10_GTGAAA_merged_sorted_end2.fq.gz
+
+   readsCommandsFile:
+exec > "./1_MappingSTAR/b_LogFiles/F10_GTGAAA__STARtmp/tmp.fifo.read2"
+echo FILE 0
+zcat      "./0_Data/b_FastqFiles/F10_GTGAAA_merged_sorted_end2.fq.gz"
+
+WARNING --outSAMstrandField=intronMotif, therefore STAR will output XS attribute
+ParametersSolo: --soloCellFilterType CellRanger2.2 filtering parameters:  3000 0.99 10
+WARNING: --limitBAMsortRAM=0, will use genome size as RAM limit for BAM sorting
+Finished loading and checking parameters
+Reading genome generation parameters:
+### /usr/lib/rna-star/bin/STAR-avx2   --runMode genomeGenerate      --runThreadN 16   --genomeDir ./1_MappingSTAR/a_IndexedGenome/   --genomeFastaFiles ./0_Data/a_References/genomeDeReference.fa      --genomeSAindexNbases 7   --outFileNamePrefix ./1_MappingSTAR/b_LogFiles/   --sjdbGTFfile ./0_Data/a_References/annotationGenesGenomeDeRef.gtf   --sjdbOverhang 199
+### GstrandBit=32
+versionGenome                 2.7.4a     ~RE-DEFINED
+genomeType                    Full     ~RE-DEFINED
+genomeFastaFiles              ./0_Data/a_References/genomeDeReference.fa        ~RE-DEFINED
+genomeSAindexNbases           7     ~RE-DEFINED
+genomeChrBinNbits             18     ~RE-DEFINED
+genomeSAsparseD               1     ~RE-DEFINED
+genomeTransformType           None     ~RE-DEFINED
+genomeTransformVCF            -     ~RE-DEFINED
+sjdbOverhang                  199     ~RE-DEFINED
+sjdbFileChrStartEnd           -        ~RE-DEFINED
+sjdbGTFfile                   ./0_Data/a_References/annotationGenesGenomeDeRef.gtf     ~RE-DEFINED
+sjdbGTFchrPrefix              -     ~RE-DEFINED
+sjdbGTFfeatureExon            exon     ~RE-DEFINED
+sjdbGTFtagExonParentTranscripttranscript_id     ~RE-DEFINED
+sjdbGTFtagExonParentGene      gene_id     ~RE-DEFINED
+sjdbInsertSave                Basic     ~RE-DEFINED
+genomeFileSizes               12313182   96952593        ~RE-DEFINED
+Genome version is compatible with current STAR
+Number of real (reference) chromosomes= 1
+1	17	10956400	0
+--sjdbOverhang = 199 taken from the generated genome
+Started loading the genome: Wed Dec  9 15:25:59 2026
+
+Genome: size given as a parameter = 12313182
+SA: size given as a parameter = 96952593
+SAindex: size given as a parameter = 1
+Read from SAindex: pGe.gSAindexNbases=7  nSAi=21844
+nGenome=12313182;  nSAbyte=96952593
+GstrandBit=32   SA number of indices=23503658
+Shared memory is not used for genomes. Allocated a private copy of the genome.
+Genome file size: 12313182 bytes; state: good=1 eof=0 fail=0 bad=0
+Loading Genome ... done! state: good=1 eof=0 fail=0 bad=0; loaded 12313182 bytes
+SA file size: 96952593 bytes; state: good=1 eof=0 fail=0 bad=0
+Loading SA ... done! state: good=1 eof=0 fail=0 bad=0; loaded 96952593 bytes
+Loading SAindex ... done: 95643 bytes
+Finished loading the genome: Wed Dec  9 15:25:59 2026
+
+Processing splice junctions database sjdbN=3266,   pGe.sjdbOverhang=199 
+To accommodate alignIntronMax=25000 redefined winBinNbits=13
+To accommodate alignIntronMax=25000 and alignMatesGapMax=0, redefined winFlankNbins=4 and winAnchorDistNbins=8
+Created thread # 1
+Created thread # 2
+Created thread # 3
+Starting to map file # 0
+mate 1:   ./0_Data/b_FastqFiles/F10_GTGAAA_merged_sorted_end1.fq.gz
+mate 2:   ./0_Data/b_FastqFiles/F10_GTGAAA_merged_sorted_end2.fq.gz
+Created thread # 4
+Created thread # 5
+Created thread # 6
+Created thread # 7
+Created thread # 8
+Created thread # 9
+Created thread # 10
+Created thread # 11
+Created thread # 12
+Created thread # 13
+Created thread # 14
+Created thread # 15
+Thread #1 end of input stream, nextChar=-1
+Completed: thread #2
+Completed: thread #3
+Completed: thread #4
+Completed: thread #5
+Completed: thread #6
+Completed: thread #7
+Completed: thread #8
+Completed: thread #9
+Completed: thread #10
+Completed: thread #12
+Completed: thread #13
+Completed: thread #11
+Completed: thread #0
+Completed: thread #15
+Completed: thread #14
+BAM sorting: 40354 mapped reads
+BAM sorting bins genomic start loci:
+1	0	5430451
+2	0	5430713
+3	0	5431301
+4	0	5432226
+5	0	5432971
+6	0	5434927
+7	0	5437803
+8	0	5458220
+9	0	5463534
+10	0	5464930
+11	0	5465580
+12	0	5487983
+13	0	5488078
+14	0	5488891
+15	0	5490032
+16	0	5509682
+17	0	5509837
+18	0	5509957
+19	0	5510044
+20	0	5510153
+21	0	5510264
+22	0	5510384
+23	0	5510537
+24	0	5510686
+25	0	5510817
+26	0	5511009
+27	0	5511116
+28	0	5511266
+29	0	5511702
+30	0	5511827
+31	0	5512372
+32	0	5512642
+33	0	5512962
+34	0	5513316
+35	0	5513876
+36	0	5514528
+37	0	5515194
+38	0	5516007
+39	0	5516184
+40	0	5520170
+41	0	5520517
+42	0	5521149
+43	0	5521922
+44	0	5525115
+45	0	5527527
+46	0	5528187
+47	0	5529989
+48	0	5530328
+Completed: thread #1
+Joined thread # 1
+Joined thread # 2
+Joined thread # 3
+Joined thread # 4
+Joined thread # 5
+Joined thread # 6
+Joined thread # 7
+Joined thread # 8
+Joined thread # 9
+Joined thread # 10
+Joined thread # 11
+Joined thread # 12
+Joined thread # 13
+Joined thread # 14
+Joined thread # 15
+Dec 09 15:26:03 ..... finished mapping
+RAM after mapping:
+VmPeak:	 2859936 kB; VmSize:	 2704244 kB; VmHWM:	 1775488 kB; VmRSS:	 1765740 kB; 
+RAM after freeing genome index memory:
+VmPeak:	 2859936 kB; VmSize:	 2597532 kB; VmHWM:	 1775488 kB; VmRSS:	 1659036 kB; 
+Dec 09 15:26:03 ..... started sorting BAM
+Max memory needed for sorting = 250530
+ALL DONE!

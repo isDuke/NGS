@@ -1,0 +1,96 @@
+STAR version=2.7.11b
+STAR compilation time,server,dir=2026-08-21T05:16:37+00:00 <place not set in Debian package>
+##### Command Line:
+/usr/lib/rna-star/bin/STAR-avx2 --runThreadN 16 --runMode genomeGenerate --genomeDir ./1_MappingSTAR/a_IndexedGenome/ --genomeFastaFiles ./0_Data/a_References/genomeDeReference.fa --genomeSAindexNbases 7 --sjdbGTFfile ./0_Data/a_References/annotationGenesGenomeDeRef.gtf --sjdbOverhang 199 --outFileNamePrefix ./1_MappingSTAR/b_LogFiles/
+##### Initial USER parameters from Command Line:
+outFileNamePrefix                 ./1_MappingSTAR/b_LogFiles/
+###### All USER parameters from Command Line:
+runThreadN                    16     ~RE-DEFINED
+runMode                       genomeGenerate        ~RE-DEFINED
+genomeDir                     ./1_MappingSTAR/a_IndexedGenome/     ~RE-DEFINED
+genomeFastaFiles              ./0_Data/a_References/genomeDeReference.fa        ~RE-DEFINED
+genomeSAindexNbases           7     ~RE-DEFINED
+sjdbGTFfile                   ./0_Data/a_References/annotationGenesGenomeDeRef.gtf     ~RE-DEFINED
+sjdbOverhang                  199     ~RE-DEFINED
+outFileNamePrefix             ./1_MappingSTAR/b_LogFiles/     ~RE-DEFINED
+##### Finished reading parameters from all sources
+
+##### Final user re-defined parameters-----------------:
+runMode                           genomeGenerate   
+runThreadN                        16
+genomeDir                         ./1_MappingSTAR/a_IndexedGenome/
+genomeFastaFiles                  ./0_Data/a_References/genomeDeReference.fa   
+genomeSAindexNbases               7
+outFileNamePrefix                 ./1_MappingSTAR/b_LogFiles/
+sjdbGTFfile                       ./0_Data/a_References/annotationGenesGenomeDeRef.gtf
+sjdbOverhang                      199
+
+-------------------------------
+##### Final effective command line:
+/usr/lib/rna-star/bin/STAR-avx2   --runMode genomeGenerate      --runThreadN 16   --genomeDir ./1_MappingSTAR/a_IndexedGenome/   --genomeFastaFiles ./0_Data/a_References/genomeDeReference.fa      --genomeSAindexNbases 7   --outFileNamePrefix ./1_MappingSTAR/b_LogFiles/   --sjdbGTFfile ./0_Data/a_References/annotationGenesGenomeDeRef.gtf   --sjdbOverhang 199
+----------------------------------------
+
+Number of fastq files for each mate = 1
+ParametersSolo: --soloCellFilterType CellRanger2.2 filtering parameters:  3000 0.99 10
+Finished loading and checking parameters
+--genomeDir directory exists and will be overwritten: ./1_MappingSTAR/a_IndexedGenome/
+Dec 09 15:25:39 ... starting to generate Genome files
+./0_Data/a_References/genomeDeReference.fa : chr # 0  "17" chrStart: 0
+Chromosome sequence lengths: 
+17	10956400
+Genome sequence total length = 10956400
+Genome size with padding = 11010048
+Dec 09 15:25:39 ..... processing annotations GTF
+Processing pGe.sjdbGTFfile=./0_Data/a_References/annotationGenesGenomeDeRef.gtf, found:
+		592 transcripts
+		6135 exons (non-collapsed)
+		3272 collapsed junctions
+Total junctions: 3272
+Dec 09 15:25:40 ..... finished GTF processing
+
+Estimated genome size with padding and SJs: total=genome+SJ=410010048 = 11010048 + 399000000
+GstrandBit=32
+Number of SA indices: 20903922
+Dec 09 15:25:40 ... starting to sort Suffix Array. This may take a long time...
+Number of chunks: 16;   chunks size limit: 11148752 bytes
+Dec 09 15:25:40 ... sorting Suffix Array chunks and saving them to disk...
+Writing 10718624 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_0 ; empty space on disk = 2441218097152 bytes ... done
+Writing 10542512 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_1 ; empty space on disk = 2441207611392 bytes ... done
+Writing 10830040 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_2 ; empty space on disk = 2441197125632 bytes ... done
+Writing 10270608 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_3 ; empty space on disk = 2441186639872 bytes ... done
+Writing 10977656 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_4 ; empty space on disk = 2441176154112 bytes ... done
+Writing 10934832 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_5 ; empty space on disk = 2441164619776 bytes ... done
+Writing 10192240 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_6 ; empty space on disk = 2441154134016 bytes ... done
+Writing 10755048 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_7 ; empty space on disk = 2441143648256 bytes ... done
+Writing 10022840 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_8 ; empty space on disk = 2441133162496 bytes ... done
+Writing 10826992 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_9 ; empty space on disk = 2441122676736 bytes ... done
+Writing 10751080 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_10 ; empty space on disk = 2441112190976 bytes ... done
+Writing 10765384 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_11 ; empty space on disk = 2441101705216 bytes ... done
+Writing 11091088 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_12 ; empty space on disk = 2441090170880 bytes ... done
+Writing 10728592 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_13 ; empty space on disk = 2441079685120 bytes ... done
+Writing 10998968 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_14 ; empty space on disk = 2441069199360 bytes ... done
+Writing 6824872 bytes into ./1_MappingSTAR/a_IndexedGenome//SA_15 ; empty space on disk = 2441057665024 bytes ... done
+Dec 09 15:25:51 ... loading chunks from disk, packing SA...
+Dec 09 15:25:52 ... finished generating suffix array
+Dec 09 15:25:52 ... generating Suffix Array index
+Dec 09 15:25:52 ... completed Suffix Array index
+Dec 09 15:25:52   Finished preparing junctions
+Dec 09 15:25:52 ..... inserting junctions into the genome indices
+Dec 09 15:25:56   Finished SA search: number of new junctions=3266, old junctions=0
+Dec 09 15:25:56   Finished sorting SA indicesL nInd=2599736
+Genome size with junctions=12313182  11010048   1303134
+GstrandBit1=32   GstrandBit=32
+Dec 09 15:25:57   Finished inserting junction indices
+Dec 09 15:25:57   Finished SAi
+Dec 09 15:25:57 ..... finished inserting junctions into genome
+Dec 09 15:25:57 ... writing Genome to disk ...
+Writing 12313182 bytes into ./1_MappingSTAR/a_IndexedGenome//Genome ; empty space on disk = 2441218097152 bytes ... done
+SA size in bytes: 96952593
+Dec 09 15:25:57 ... writing Suffix Array to disk ...
+Writing 96952593 bytes into ./1_MappingSTAR/a_IndexedGenome//SA ; empty space on disk = 2441205514240 bytes ... done
+Dec 09 15:25:58 ... writing SAindex to disk
+Writing 8 bytes into ./1_MappingSTAR/a_IndexedGenome//SAindex ; empty space on disk = 2441109045248 bytes ... done
+Writing 64 bytes into ./1_MappingSTAR/a_IndexedGenome//SAindex ; empty space on disk = 2441109045248 bytes ... done
+Writing 95571 bytes into ./1_MappingSTAR/a_IndexedGenome//SAindex ; empty space on disk = 2441109045248 bytes ... done
+Dec 09 15:25:58 ..... finished successfully
+DONE: Genome generation, EXITING
