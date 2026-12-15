@@ -28,19 +28,21 @@ vep_final <- vep %>%
   ) %>%
   select(-row_id)
 
-vep_final
+
 
 # Notre df est remplis de snp pour lesquelles le gentotype (GT), n'a pas pu être déterminer (./.) à cause du manque de profondeur.
 # Nous filtrons donc ces SNP pour notre analyse : 700 obs => 264 obs
+seuil_dp = 5
 vcf_filtered <- vcf %>%
-  filter(F10_GTGAAA.GT != "./.",
-         F11_ACAGTG.GT != "./.",
-         F13_GATCAG.GT != "./.",
-         F5_GTTTCG.GT != "./.",
-         F6_GTCCGC.GT != "./.",
-         F7_CCGTCC.GT != "./.",
-         F8_TGACCA.GT != "./.",
-         F9_GTGGCC.GT != "./.")
+  filter(F10_GTGAAA.DP > seuil_dp,
+         F11_ACAGTG.DP  > seuil_dp,
+         F13_GATCAG.DP  > seuil_dp,
+         F5_GTTTCG.DP  > seuil_dp,
+         F6_GTCCGC.DP  > seuil_dp,
+         F7_CCGTCC.DP  > seuil_dp,
+         F8_TGACCA.DP  > seuil_dp,
+         F9_GTGGCC.DP  > seuil_dp)
+
 vcf_filtered_GT <- vcf_filtered %>% select(POS, F10_GTGAAA.GT, F11_ACAGTG.GT, F13_GATCAG.GT, F5_GTTTCG.GT, F6_GTCCGC.GT, F7_CCGTCC.GT, F8_TGACCA.GT, F9_GTGGCC.GT)
 vcf_filtered_GT_long <- vcf_filtered_GT %>%
   pivot_longer(cols = -POS, #tout sauf POS
