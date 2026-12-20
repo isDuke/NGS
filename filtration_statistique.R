@@ -45,7 +45,7 @@ vep_final %>%
   group_by(SYMBOL) %>%
   count(sort =TRUE)
 
-position_supImpact <- vep_final_filtered %>%
+position_supImpact <- vep_final %>%
   select(Position) %>%
   unique() %>%
   unlist(use.names = FALSE)
